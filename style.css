@@ -1,0 +1,27 @@
+:root{ --navy:#0b0624; --red:#8b7707; --gold:#F77F00; --green:#2d726a; --bg:#F4F4F9; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+body{background:var(--bg)}
+.bg-logo{ background:url('jic.png') center/400px no-repeat fixed; opacity:0.05; position:fixed; width:100%; height:100%; z-index:-1; }
+header{text-align:center;padding:25px;background:linear-gradient(135deg,var(--navy),var(--red));color:#fff}
+.logo{width:80px;height:80px;border-radius:50%;background:#fff;padding:6px}
+header h1{font-size:3rem;letter-spacing:5px;font-weight:900}
+.container{display:flex;gap:25px;max-width:1400px;margin:30px auto;padding:0 20px}
+.sidebar{width:280px;display:flex;flex-direction:column;gap:15px}
+.sidebar button{ padding:18px;background:#96948f;border-left:8px solid var(--gold);font-weight:800;color:var(--navy); border-radius:12px;cursor:pointer;transition:0.3s;font-size:17px;border:none}
+.sidebar button:hover{background:var(--navy);color:#fff;transform:translateX(12px)}
+main{flex:1}
+.card{ background:#fff;padding:35px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,0.1)}
+.login-card{max-width:650px;margin:auto}
+form{display:grid;gap:15px;margin-top:15px}
+input,select{padding:14px;border:2px solid #ddd;border-radius:10px;font-size:16px}
+.btn-row{display:flex; gap:12px}
+.save-btn{ padding:10px 20px;background:var(--navy);color:#fff;border:0;border-radius:9px; font-weight:700;cursor:pointer;transition:0.25s;width:fit-content}
+.save-btn:hover{background:var(--red);transform:translateY(-3px)}
+.save-btn.alt{background:var(--gold); color:var(--navy)}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.75);z-index:1000}
+.modal-box{background:#fff;margin:3% auto;padding:30px;border-radius:18px;width:95%;max-width:950px;max-height:88vh;overflow-y:auto}
+.close{float:right;font-size:35px;cursor:pointer}
+.table{overflow-x:auto;margin-top:20px}
+table{width:100%;border-collapse:collapse} th{background:var(--navy);color:#fff;padding:12px;text-align:left} td{padding:11px;border-bottom:1px solid #eee}
+.btn{padding:8px 14px;border:0;border-radius:8px;cursor:pointer;font-weight:700;margin:4px;color:#fff}.approve{background:var(--green)}.decline{background:var(--red)}
+@media(max-width:900px){.container{flex-direction:column}.sidebar{width:100%;flex-direction:row;overflow-x:auto}}

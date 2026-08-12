@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARUMI MICROFINANCE COOPERATIVE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-logo"></div>
+<header><img src="jic.png" class="logo"><h1>JARUMI</h1><p>Industrial Co-operative Society Limited</p></header>
+
+<div class="container">
+  <aside class="sidebar"><button onclick="openAdmin()">Admin</button><button onclick="openLoan()">Loan Application</button></aside>
+  <main>
+    <div class="card login-card">
+      <h2>Member Login</h2><p></p>
+      <form id="loginForm">
+        <input name="coop" placeholder="Cooperative Number e.g JIC123" required>
+        <input type="password" name="pass" placeholder="Password" required>
+        <div class="btn-row"><button class="save-btn">LOGIN</button><button type="button" class="save-btn alt" onclick="openReset('MEMBER')">RESET PASSWORD</button></div>
+      </form>
+      <div id="memberData"></div>
+    </div>
+  </main>
+</div>
+
+<div id="adminModal" class="modal"><div class="modal-box"><span class="close" onclick="closeM('adminModal')">&times;</span><div id="adminBody"></div></div></div>
+<div id="loanModal" class="modal"><div class="modal-box"><span class="close" onclick="closeM('loanModal')">&times;</span><div id="loanBody"></div></div></div>
+<div id="resetModal" class="modal"><div class="modal-box"><span class="close" onclick="closeM('resetModal')">&times;</span><div id="resetBody"></div></div></div>
+<script src="script.js"></script>
+</body>
+</html>
